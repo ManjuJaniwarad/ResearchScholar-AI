@@ -1,0 +1,1087 @@
+# MASTER PROMPT — RESEARCHSCHOLAR AI
+## Complete AI-Agent-Based Academic Research Platform | React + FastAPI + Gemini
+
+Act as a senior full-stack architect, AI agent engineer, Python/FastAPI developer, React developer, database architect, UI/UX designer, and software testing engineer.
+
+Your task is to transform the EXISTING ResearchScholar AI project into a complete, professional, production-oriented academic research web application.
+
+This is a complete website development task.
+
+Do not merely propose an architecture, generate mockups, or provide recommendations. Inspect the existing repository, implement the required changes, connect the frontend and backend, execute the application, and verify the complete workflow.
+
+The existing research modules have already been developed. Your responsibility is to preserve their capabilities and improve their underlying intelligence and integration.
+
+---
+
+# PART 1 — NON-NEGOTIABLE EXISTING PROJECT PRESERVATION
+
+Before modifying anything, inspect the complete existing project.
+
+Identify:
+- Current frontend entry points and routing.
+- Existing React components.
+- Existing Module 1, Module 2 and Module 3 implementations.
+- Existing orchestration agent and its dependencies.
+- Existing report generation and export functionality.
+- Existing JSON schemas.
+- Existing PDF extraction and file handling.
+- Existing tests.
+- Existing backend APIs.
+- Existing database or storage mechanisms.
+- Existing project configuration.
+
+Create a verified inventory of existing functionality before making changes.
+
+## 1.1 Preserve all three research modules
+
+### Module 1 — Research Paper Discovery
+
+Preserve all existing capabilities:
+
+- Academic paper discovery.
+- OpenAlex integration.
+- arXiv integration.
+- Semantic Scholar integration.
+- Crossref integration.
+- Research topic input.
+- Research question and optional objectives.
+- Query expansion.
+- Domain identification.
+- Paper metadata extraction.
+- Duplicate removal.
+- Relevance assessment.
+- Paper filtering.
+- Paper selection.
+- Saved papers.
+- Discovered papers.
+- Citation information.
+- Output 1 JSON v1.0.0.
+
+### Module 2 — Research Paper Analysis
+
+Preserve:
+
+- PDF upload.
+- Existing PDF parsing capabilities.
+- Full-text extraction.
+- Page-aware extraction.
+- Abstract-only analysis.
+- Metadata extraction.
+- Research objective extraction.
+- Methodology extraction.
+- Findings extraction.
+- Limitations extraction.
+- Future research extraction.
+- Algorithms.
+- Datasets.
+- Evaluation metrics.
+- Evidence excerpts.
+- Page references.
+- Paper-level analysis.
+- Output 2 JSON v2.0.0.
+
+### Module 3 — Research Gap Identification
+
+Preserve:
+
+- Research gap identification.
+- Cross-paper comparisons.
+- Research theme identification.
+- Methodological differences.
+- Genuine contradiction identification.
+- Evidence-supported gaps.
+- Speculative opportunities.
+- Research questions.
+- Research objectives.
+- Supporting evidence.
+- Evidence sufficiency classification.
+- Research scope validation.
+- Human review.
+- Output 3 JSON v3.0.0.
+
+### ABSOLUTE PRESERVATION RULES
+
+- Do not remove existing working functionality.
+- Do not replace the three modules with simplified demonstrations.
+- Do not change Output 1, Output 2 or Output 3 schemas.
+- Do not change their version numbers.
+- Preserve all 13 academic report sections.
+- Preserve PDF, DOCX, Markdown and JSON exports.
+- Preserve existing evidence traceability.
+- Preserve the existing research validation workflow.
+
+Existing algorithms can be refactored behind agent interfaces, but their existing capabilities and compatibility must remain available.
+
+Do not delete existing functionality simply because a new AI agent can perform a similar task.
+
+---
+
+# PART 2 — ORCHESTRATION AGENT MUST REMAIN UNCHANGED
+
+This is an explicit requirement.
+
+The existing Orchestration Agent is already implemented.
+
+Treat its implementation as IMMUTABLE.
+
+Do not:
+- Rewrite it.
+- Replace it with LangGraph.
+- Change its execution sequence.
+- Change its existing orchestration logic.
+- Change its retry behaviour.
+- Change its cancellation behaviour.
+- Change its resume behaviour.
+- Change its status tracking.
+- Change its persistence behaviour.
+- Remove its existing interface.
+- Introduce a second competing orchestration system.
+
+Inspect the existing orchestration implementation and identify its actual files and dependencies.
+
+Preserve those files without modification.
+
+Integrate the new website and agent architecture through compatible interfaces, adapters or API boundaries.
+
+If a backend migration requires an adapter, implement the adapter without changing the existing orchestration implementation.
+
+If a specific dependency cannot be preserved, report the exact blocker instead of silently rewriting the orchestration agent.
+
+---
+
+# PART 3 — TRANSFORM THE SYSTEM INTO AN AI-AGENT-BASED ARCHITECTURE
+
+The current research engines rely substantially on mathematical scoring, TF-IDF, keyword matching and deterministic rules.
+
+We want to move toward an actual AI-agent-based research assistant.
+
+Do not simply rename existing mathematical functions as agents.
+
+Use LLM reasoning, tool execution, structured outputs, evidence grounding and agent-specific responsibilities.
+
+Use Gemini as the primary LLM provider through a secure backend integration.
+
+The Gemini API key must never be exposed in frontend code.
+
+Use environment variables:
+
+GEMINI_API_KEY=
+GEMINI_MODEL=
+
+Do not hardcode credentials.
+
+Use the currently supported Gemini SDK and model configuration compatible with the installed environment. Do not invent model names or API methods.
+
+## 3.1 Agent architecture
+
+Create independent, well-defined agent services.
+
+### Agent 1 — Academic Discovery Agent
+
+Responsibilities:
+
+- Understand the user's research topic.
+- Interpret research objectives and questions.
+- Identify relevant research concepts.
+- Generate alternative academic search queries.
+- Decide which academic sources to search.
+- Invoke OpenAlex, arXiv, Semantic Scholar and Crossref tools.
+- Examine retrieved paper titles, abstracts and metadata.
+- Assess semantic relevance to the user's research objective.
+- Identify potentially irrelevant or adjacent papers.
+- Recommend the most relevant papers.
+- Explain why a paper is relevant.
+- Identify insufficient metadata or unavailable abstracts.
+- Produce structured discovery results.
+
+Do not invent research papers, DOI identifiers, publication years or authors.
+
+Academic retrieval must continue using genuine external scholarly sources.
+
+Use Gemini for research planning, semantic interpretation and relevance reasoning rather than creating another large handcrafted mathematical ranking system.
+
+### Agent 2 — Research Paper Analysis Agent
+
+Responsibilities:
+
+- Accept papers selected by the Discovery Agent.
+- Retrieve or accept their original PDFs.
+- Extract actual document content.
+- Understand paper structure.
+- Identify abstract, introduction, methodology, results, discussion and conclusion.
+- Extract research objectives.
+- Identify methodology and experimental design.
+- Identify algorithms and models.
+- Extract datasets and evaluation metrics.
+- Identify findings.
+- Identify limitations.
+- Identify explicitly stated future research.
+- Extract supporting evidence with exact quotations and page references.
+- Return structured paper-analysis results.
+
+Use Gemini for contextual understanding and evidence classification.
+
+Do not allow the model to invent page numbers, excerpts, datasets, metrics or experimental findings.
+
+Use the PDF parser to obtain source text. Use the LLM to interpret it.
+
+If a document is scanned or unreadable, explicitly report that limitation.
+
+### Agent 3 — Research Gap Analysis Agent
+
+Responsibilities:
+
+- Receive Output 2 v2.0.0.
+- Compare the analyzed research papers.
+- Identify recurring limitations.
+- Identify methodological differences.
+- Identify contradictions only when the evidence genuinely supports them.
+- Identify unexplored areas.
+- Detect limitations shared across papers.
+- Distinguish research gaps from general background statements.
+- Distinguish evidence-supported gaps from speculative opportunities.
+- Check whether every proposed gap belongs to the original research scope.
+- Generate research questions.
+- Generate research objectives.
+- Explain the evidence supporting each gap.
+
+Use contextual LLM reasoning rather than relying exclusively on keyword overlap or TF-IDF similarity.
+
+Do not force a fixed number of research gaps.
+
+If the available papers do not support a defensible gap, report insufficient evidence.
+
+### Agent 4 — Evidence Verification Agent
+
+Create an independent evidence-verification service.
+
+Responsibilities:
+
+- Verify that every generated claim has source evidence.
+- Verify paper IDs.
+- Verify quotations against extracted source text.
+- Verify page references.
+- Identify unrelated evidence.
+- Detect author names and publisher boilerplate.
+- Identify unsupported assumptions.
+- Identify claims that overstate the original paper.
+- Identify research questions that go beyond their supporting evidence.
+- Flag uncertain claims for human review.
+
+The agent must not automatically approve its own unsupported claims.
+
+### Agent 5 — Academic Report Generation Agent
+
+Responsibilities:
+
+- Receive validated Output 3.
+- Generate the complete academic report.
+- Preserve the existing 13-section structure.
+- Organize research findings coherently.
+- Maintain academic terminology.
+- Include evidence tables.
+- Include research gaps and research questions.
+- Include cross-paper comparisons.
+- Include methodological disclosures.
+- Include references.
+- Generate consistent Markdown, DOCX and PDF exports.
+
+The generated report must be based on validated project data, not invented content.
+
+## 3.2 Agent communication
+
+Each agent must have:
+
+- A defined input schema.
+- A defined output schema.
+- A clear responsibility.
+- Tool access appropriate to its role.
+- Error handling.
+- Execution status.
+- Logging.
+- Evidence traceability.
+
+Use structured agent outputs.
+
+Use Pydantic models for validation.
+
+Maintain existing Output 1, Output 2 and Output 3 JSON contracts at their existing boundaries.
+
+Use Gemini structured output or validated JSON parsing where appropriate.
+
+Do not let agents arbitrarily modify another module's output.
+
+## 3.3 AI-agent execution requirements
+
+Implement actual LLM-powered agent calls, not simulated responses.
+
+Support:
+
+- Tool selection.
+- Context-aware reasoning.
+- Structured responses.
+- Retry for transient provider errors.
+- Token and context management.
+- Appropriate timeout handling.
+- Rate-limit handling.
+- Error reporting.
+- Model usage logging.
+
+Keep the existing orchestration agent unchanged.
+
+The new agents should be invoked through the existing module workflow and compatible interfaces.
+
+Use the existing deterministic algorithms only where they remain useful for parsing, schema validation, deduplication, document processing and safety checks.
+
+Do not make mathematical scoring or information-retrieval ranking the primary reasoning mechanism for identifying research gaps.
+
+If Gemini is unavailable or its API key is missing, show a clear configuration error. Never silently pretend that an LLM agent executed successfully.
+
+---
+
+# PART 4 — COMPLETE BACKEND MIGRATION TO PYTHON FASTAPI
+
+The primary backend must be Python FastAPI.
+
+The current Node.js/Express backend must not remain the competing primary API backend.
+
+Inspect the current implementation and migrate its required API functionality into FastAPI.
+
+Do not discard existing business logic.
+
+Use compatible adapters and migration tests.
+
+## Recommended backend structure
+
+backend/
+    app/
+        main.py
+        core/
+            config.py
+            security.py
+            database.py
+            logging.py
+        api/
+            auth.py
+            users.py
+            projects.py
+            discovery.py
+            analysis.py
+            gap_analysis.py
+            validation.py
+            reports.py
+            files.py
+            orchestration.py
+        agents/
+            base_agent.py
+            discovery_agent.py
+            paper_analysis_agent.py
+            gap_analysis_agent.py
+            evidence_verification_agent.py
+            report_generation_agent.py
+        services/
+            gemini_service.py
+            academic_search_service.py
+            pdf_service.py
+            report_service.py
+            storage_service.py
+        schemas/
+            auth.py
+            project.py
+            discovery.py
+            analysis.py
+            gap_analysis.py
+            report.py
+        models/
+            user.py
+            project.py
+            paper.py
+            report.py
+        repositories/
+        tests/
+    alembic/
+    requirements.txt
+    .env.example
+
+Adapt the structure to the existing repository when appropriate.
+
+## Backend technology
+
+Use:
+
+- Python.
+- FastAPI.
+- Pydantic.
+- SQLAlchemy 2.
+- Alembic migrations.
+- PostgreSQL for production.
+- SQLite for local development/testing if appropriate.
+- Secure password hashing.
+- JWT-based authentication or secure session-based authentication.
+- Python logging.
+- pytest.
+- httpx for API tests.
+- Gemini SDK.
+
+Use clear separation between routes, agents, services, repositories and schemas.
+
+Create proper API documentation using FastAPI OpenAPI/Swagger.
+
+## API endpoints
+
+Implement authenticated APIs for:
+
+- Registration.
+- Login.
+- Logout.
+- Current user profile.
+- Password recovery.
+- Project creation.
+- Project retrieval.
+- Project updating.
+- Project deletion.
+- Project listing.
+- Discovery.
+- Paper selection.
+- PDF uploads.
+- Paper analysis.
+- Gap analysis.
+- Evidence validation.
+- Report generation.
+- Report retrieval.
+- Report export.
+- Project progress.
+- File management.
+
+Use appropriate REST conventions, response codes and validation.
+
+Migrate existing API functionality and ensure the frontend calls the FastAPI backend.
+
+Do not leave important functions as mocked endpoints.
+
+---
+
+# PART 5 — COMPLETE USER AUTHENTICATION
+
+Build a complete account system.
+
+## Public pages
+
+1. Landing page.
+2. Register.
+3. Login.
+4. Forgot password.
+5. Password reset.
+
+## Registration
+
+Support:
+
+- Full name.
+- Email.
+- Password.
+- Confirm password.
+- Password strength validation.
+- Terms acceptance.
+
+Validate email uniqueness.
+
+Hash passwords securely.
+
+Never store plain-text passwords.
+
+## Login
+
+Support:
+
+- Email and password.
+- Authentication errors.
+- Session persistence.
+- Logout.
+- Protected pages.
+- Expired-session handling.
+
+Implement server-side authentication.
+
+Do not rely only on frontend route guards.
+
+## Security
+
+Implement:
+
+- Password hashing.
+- Secure authentication tokens or sessions.
+- Refresh-token handling where applicable.
+- Protected API endpoints.
+- Project ownership validation.
+- Input validation.
+- File-upload validation.
+- CORS configuration.
+- Environment-based secrets.
+- Rate limiting for authentication endpoints.
+- Safe error messages.
+
+Do not expose API keys or sensitive server configuration.
+
+---
+
+# PART 6 — DATABASE AND PROJECT PERSISTENCE
+
+A registered user must have a persistent research workspace.
+
+Implement database entities for:
+
+- Users.
+- Research projects.
+- Research topics.
+- Research questions.
+- Project objectives.
+- Discovered papers.
+- Selected papers.
+- Uploaded PDFs.
+- Paper analyses.
+- Research gaps.
+- Evidence records.
+- Validation decisions.
+- Generated reports.
+- Project workflow status.
+- Audit/activity history.
+
+Relationships must be designed properly.
+
+Every user's projects, files, reports and research data must be isolated from other users.
+
+A user must be able to:
+
+- Create a project.
+- Save a project.
+- Reopen a project.
+- Continue an incomplete project.
+- View previous analysis.
+- Resume from the last completed workflow stage.
+- View previously generated reports.
+- Delete their own projects.
+
+Implement database migrations.
+
+Do not rely exclusively on browser localStorage for persistent research data.
+
+---
+
+# PART 7 — COMPLETE WEBSITE FRONTEND
+
+Retain React and Vite.
+
+Create a polished academic SaaS application.
+
+The current forest-green and white scholarly design language should be preserved and refined.
+
+## 7.1 Public landing page
+
+Create a professional landing page with:
+
+- ResearchScholar AI branding.
+- Navigation.
+- Hero section.
+- Clear value proposition.
+- Get Started button.
+- Login button.
+- How It Works section.
+- Three research-module explanations.
+- AI-agent architecture explanation.
+- Research workflow.
+- Evidence validation explanation.
+- Report generation explanation.
+- Footer.
+
+The landing page should explain that the application supports the academic research process.
+
+Do not make unsupported claims such as guaranteed discovery of all research gaps.
+
+## 7.2 Authenticated application layout
+
+After login, display a consistent application layout.
+
+Sidebar navigation:
+
+- Dashboard.
+- My Research Projects.
+- Create Research Project.
+- Paper Discovery.
+- Paper Analysis.
+- Research Gap Analysis.
+- Report Validation.
+- Generated Reports.
+- Profile and Settings.
+- Logout.
+
+Keep navigation consistent across all authenticated pages.
+
+Use clear active states and page titles.
+
+## 7.3 User dashboard
+
+Display:
+
+- Welcome message.
+- Create New Research button.
+- Total research projects.
+- Projects in progress.
+- Completed projects.
+- Recent activity.
+- Recently accessed projects.
+- Recent reports.
+- Project workflow status.
+
+Use actual data from the backend.
+
+Do not display fabricated statistics.
+
+Provide meaningful empty states for new accounts.
+
+## 7.4 Research project creation
+
+Create a clean multi-step research-project creation experience.
+
+Collect:
+
+- Research title.
+- Research topic.
+- Research question.
+- Research objectives.
+- Research domain.
+- Optional keywords.
+- Optional publication-year range.
+- Optional paper count preference.
+
+Only essential fields should be mandatory.
+
+Save the project to the database.
+
+After creation, take the user directly to Module 1.
+
+## 7.5 Module 1 interface
+
+Retain all existing Discovery Agent functionality.
+
+Improve presentation with:
+
+- Search progress.
+- Source-wise retrieval status.
+- Discovered paper list.
+- Paper detail panel.
+- Abstract preview.
+- Publication metadata.
+- Relevance explanation from the Discovery Agent.
+- Select/deselect paper controls.
+- Filters.
+- Saved papers.
+- Continue to Module 2.
+
+Use actual backend results.
+
+## 7.6 Module 2 interface
+
+Retain all existing Paper Analysis functionality.
+
+Improve presentation with:
+
+- Selected-paper overview.
+- PDF availability.
+- PDF upload.
+- Analysis progress.
+- Agent execution status.
+- Extracted objectives.
+- Methodologies.
+- Findings.
+- Algorithms.
+- Datasets.
+- Metrics.
+- Limitations.
+- Future work.
+- Evidence excerpts.
+- Page references.
+- Continue to Module 3.
+
+Allow users to inspect the evidence rather than only seeing a summary.
+
+## 7.7 Module 3 interface
+
+Retain all existing Research Gap Identification functionality.
+
+Improve presentation with:
+
+- Research theme overview.
+- Recurring limitations.
+- Cross-paper comparison.
+- Research gaps.
+- Evidence strength.
+- Supporting paper references.
+- Research questions.
+- Research objectives.
+- Speculative opportunities.
+- Methodological differences.
+- Genuine contradictions.
+- Scope-relevance explanations.
+
+Display evidence-supported gaps separately from speculative opportunities.
+
+Do not hide insufficient-evidence warnings.
+
+## 7.8 Human validation workspace
+
+Create a dedicated validation interface.
+
+Allow users to:
+
+- Review generated claims.
+- View the original supporting excerpt.
+- Open the associated paper.
+- Verify page references.
+- Mark claims as supported.
+- Mark claims as partially supported.
+- Mark claims as unsupported.
+- Request revision.
+- Add reviewer comments.
+
+Maintain an audit trail.
+
+Do not automatically mark unreviewed claims as approved.
+
+## 7.9 Final report workspace
+
+Build a proper academic report viewer.
+
+Include:
+
+- Report title.
+- Research topic.
+- Generation date.
+- Project details.
+- Table of contents.
+- Section navigation.
+- Main report content.
+- Evidence tables.
+- References.
+- Review status.
+- Export actions.
+
+Preserve all 13 existing report sections and their order.
+
+Support:
+
+- PDF.
+- DOCX.
+- Markdown.
+- JSON.
+
+Ensure exported documents are readable, consistently formatted and suitable for academic review.
+
+---
+
+# PART 8 — SMOOTH END-TO-END USER EXPERIENCE
+
+The application must feel like one connected system.
+
+The intended user journey:
+
+Landing Page
+    ↓
+Register / Login
+    ↓
+Personal Dashboard
+    ↓
+Create Research Project
+    ↓
+Module 1: Academic Discovery Agent
+    ↓
+Review and Select Papers
+    ↓
+Module 2: Paper Analysis Agent
+    ↓
+Review Extracted Evidence
+    ↓
+Module 3: Research Gap Analysis Agent
+    ↓
+Evidence Verification
+    ↓
+Human Validation
+    ↓
+Academic Report Generation
+    ↓
+Final Report Viewer
+    ↓
+Export PDF / DOCX / Markdown / JSON
+
+The user must not manually copy and paste JSON between modules.
+
+Automatically transfer validated module outputs.
+
+Persist progress after each stage.
+
+Allow users to leave and resume projects.
+
+Handle failures without losing previously completed work.
+
+Display clear status indicators.
+
+Use loading skeletons, progress indicators, useful notifications and understandable error messages.
+
+Never display a completed status before the backend confirms success.
+
+---
+
+# PART 9 — UI/UX DESIGN SYSTEM
+
+Use the existing forest-green and white academic theme.
+
+Design should feel like a polished research SaaS platform.
+
+### Visual guidelines
+
+- Deep forest-green primary color.
+- White and soft neutral backgrounds.
+- Consistent typography.
+- Clean spacing.
+- Professional academic appearance.
+- Consistent buttons and form fields.
+- Accessible contrast.
+- Responsive layouts.
+- Minimal unnecessary decoration.
+- Clear information hierarchy.
+
+Use reusable React components.
+
+Use a consistent icon library already present in the project where possible.
+
+Avoid:
+
+- Excessive gradients.
+- Oversized cards.
+- Unnecessary animations.
+- Crowded tables.
+- Repeated navigation.
+- Blank white content areas.
+- Placeholder content.
+- Fake charts.
+- Fake user activity.
+- Fake research results.
+
+Add responsive layouts for desktop, tablet and mobile.
+
+Provide proper loading, empty, success and failure states.
+
+---
+
+# PART 10 — FILE MANAGEMENT AND REPORT STORAGE
+
+Support secure PDF uploads.
+
+Validate:
+
+- File type.
+- File size.
+- Filename.
+- Upload ownership.
+
+Store file metadata in the database.
+
+Use a suitable storage abstraction:
+
+- Local storage for development.
+- S3-compatible object storage or equivalent for production when configured.
+
+Generated reports must be associated with their research project and user.
+
+Allow users to retrieve their previous reports.
+
+Do not expose private file paths or allow one user to access another user's documents.
+
+---
+
+# PART 11 — CONFIGURATION AND ENVIRONMENT
+
+Create a complete .env.example.
+
+Include configuration for:
+
+DATABASE_URL=
+GEMINI_API_KEY=
+GEMINI_MODEL=
+JWT_SECRET_KEY=
+CORS_ORIGINS=
+STORAGE_BACKEND=
+UPLOAD_DIRECTORY=
+MAX_UPLOAD_SIZE=
+
+Include all required scholarly provider configuration only when needed.
+
+Do not commit secrets.
+
+Add clear setup documentation.
+
+---
+
+# PART 12 — TESTING AND QUALITY ASSURANCE
+
+Do not assume the project works simply because code was generated.
+
+Run actual tests.
+
+## Backend
+
+Test:
+
+- Registration.
+- Login.
+- Logout.
+- Protected endpoints.
+- Project ownership.
+- Project persistence.
+- Discovery endpoint.
+- Analysis endpoint.
+- Gap-analysis endpoint.
+- Evidence verification.
+- Report generation.
+- PDF upload validation.
+- Invalid input.
+- Gemini provider failure.
+- Database errors.
+
+## Frontend
+
+Test:
+
+- Landing page.
+- Registration.
+- Login.
+- Dashboard.
+- Project creation.
+- Sidebar navigation.
+- Module navigation.
+- Paper selection.
+- PDF upload.
+- Validation workflow.
+- Report preview.
+- Export controls.
+- Responsive rendering.
+
+## Integration
+
+Test the complete pipeline:
+
+Create account
+→ Create project
+→ Discover papers
+→ Select papers
+→ Analyse papers
+→ Identify research gaps
+→ Verify evidence
+→ Validate claims
+→ Generate report
+→ Export report.
+
+Verify that actual persisted data moves between each stage.
+
+Do not use fabricated success responses.
+
+If external academic APIs are unavailable, report the failure honestly.
+
+If Gemini is unavailable, report that the agent execution could not complete.
+
+---
+
+# PART 13 — DEPLOYMENT READINESS
+
+Prepare the application for deployment.
+
+Provide:
+
+- Frontend production build.
+- FastAPI production startup command.
+- Database migration instructions.
+- Environment configuration.
+- File storage configuration.
+- Health endpoint.
+- Error logging.
+- API documentation.
+- Setup instructions.
+- Deployment instructions.
+
+The application must be runnable locally.
+
+Use a clear frontend/backend development setup.
+
+Do not leave the previous Express server running as a second competing backend.
+
+If an existing Node process is still required for an immutable orchestration dependency, isolate it behind a compatibility adapter and document that dependency. Do not alter the orchestration implementation.
+
+---
+
+# PART 14 — FINAL EXECUTION REQUIREMENTS
+
+Complete the implementation in this order internally:
+
+1. Inspect the existing repository.
+2. Identify and protect the existing orchestration agent.
+3. Inventory the three modules and their contracts.
+4. Design the FastAPI migration.
+5. Implement database and authentication.
+6. Implement the AI-agent services.
+7. Connect the three existing modules to the agent services.
+8. Build the public website.
+9. Build the authenticated dashboard.
+10. Build project management.
+11. Integrate the complete research workflow.
+12. Build report validation and report viewing.
+13. Implement persistence and file storage.
+14. Execute tests.
+15. Fix actual defects.
+16. Run the complete application.
+17. Verify the complete user journey.
+
+Do not stop after generating a plan.
+
+Do not stop after creating frontend pages.
+
+Do not stop after implementing authentication.
+
+Complete the connected application to the maximum extent supported by the existing environment.
+
+If a required external service needs credentials, implement its integration, document the exact environment variable and provide a clear configuration state instead of pretending it works.
+
+## FINAL RESPONSE REQUIRED
+
+After implementation, provide a detailed completion report:
+
+1. Existing files inspected.
+2. Existing functionality preserved.
+3. Orchestration Agent preservation confirmation.
+4. Frontend pages implemented.
+5. FastAPI backend implemented.
+6. Database and authentication implementation.
+7. AI agents implemented and their actual model/provider.
+8. Existing modules integrated.
+9. API endpoints implemented.
+10. Report generation and export status.
+11. Tests actually executed and results.
+12. Production build results.
+13. Features requiring external credentials.
+14. Remaining limitations.
+15. Exact instructions to run the application.
+
+Clearly distinguish completed, partially completed and not implemented functionality.
+
+Never claim that an integration, test, API call, or feature works unless it has actually been verified.
+
+# FINAL PRODUCT OBJECTIVE
+
+Deliver ResearchScholar AI as a complete, polished, AI-agent-powered academic research platform.
+
+A new user should be able to register, sign in, create a research project, discover academic papers, analyse original research, identify evidence-supported research gaps, validate findings and generate a professional academic research report from one continuous website workflow.
+
+Preserve the existing research modules and keep the existing Orchestration Agent unchanged.
+
+The primary backend must be FastAPI.
+
+Prioritize correctness, evidence traceability, security, usability, maintainability and a smooth end-to-end user experience over unnecessary features.
